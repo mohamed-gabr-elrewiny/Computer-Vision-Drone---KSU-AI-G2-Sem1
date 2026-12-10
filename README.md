@@ -1,4 +1,4 @@
-# Computer-Vision-Drone---KSU-AI-G2-Sem1
+# Computer-Vision-Chess_Bot_Arm---KSU-AI-G2-Sem1
 # Hand Gesture Controlled Drone Using Computer Vision
 
 This project aims to develop an intelligent drone control system that uses Computer Vision and hand gesture recognition to control drone movements through real-time hand and finger tracking. Instead of relying on a traditional remote controller, users can interact with the drone using intuitive hand gestures captured by a camera.
